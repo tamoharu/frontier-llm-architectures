@@ -1,0 +1,15 @@
+#import "design.typ": *
+#show: setup
+#include "opening.typ"
+#include "basics.typ"
+#include "compare.typ"
+#include "deepseek.typ"
+#include "kimi.typ"
+#include "families.typ"
+#include "systems.typ"
+#include "recurrent.typ"
+#include "memory.typ"
+#include "diffusion.typ"
+#include "closing.typ"
+#include "guide.typ"
+#include "references.typ"

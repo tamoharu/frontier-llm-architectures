@@ -1,0 +1,148 @@
+lstm	LSTM	https://ml.jku.at/publications/older/2604.pdf	Long Short-Term Memory	Hochreiter & Schmidhuber｜1997 · PMID 9377276
+rnn	翻訳と注意	https://arxiv.org/abs/1409.0473	Neural Machine Translation by Jointly Learning to Align and Translate	arXiv 1409.0473
+tr	Transformer	https://arxiv.org/abs/1706.03762	Attention Is All You Need	arXiv 1706.03762
+gptbase	初代 GPT	https://cdn.openai.com/research-covers/language-unsupervised/language_understanding_paper.pdf	Improving Language Understanding by Generative Pre-Training	Radford ほか｜OpenAI 2018
+bert	BERT	https://arxiv.org/abs/1810.04805	BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding	arXiv 1810.04805
+t5	T5	https://arxiv.org/abs/1910.10683	Exploring the Limits of Transfer Learning with a Unified Text-to-Text Transformer	arXiv 1910.10683
+gpt	GPT-3	https://arxiv.org/abs/2005.14165	Language Models are Few-Shot Learners	arXiv 2005.14165
+instruct	InstructGPT	https://arxiv.org/abs/2203.02155	Training language models to follow instructions with human feedback	arXiv 2203.02155
+llamac	LLaMA	https://arxiv.org/abs/2302.13971	LLaMA: Open and Efficient Foundation Language Models	arXiv 2302.13971
+llam3	Llama 3	https://arxiv.org/abs/2407.21783	The Llama 3 Herd of Models	arXiv 2407.21783
+rope	RoFormer	https://arxiv.org/abs/2104.09864	RoFormer: Enhanced Transformer with Rotary Position Embedding	arXiv 2104.09864
+swig	GLU	https://arxiv.org/abs/2002.05202	GLU Variants Improve Transformer	arXiv 2002.05202
+vit	ViT	https://arxiv.org/abs/2010.11929	An Image is Worth 16x16 Words: Transformers for Image Recognition at Scale	arXiv 2010.11929
+mqa	MQA	https://arxiv.org/abs/1911.02150	Fast Transformer Decoding: One Write-Head is All You Need	arXiv 1911.02150
+gqa	GQA	https://arxiv.org/abs/2305.13245	GQA: Training Generalized Multi-Query Transformer Models from Multi-Head Checkpoints	arXiv 2305.13245
+flashatt	FlashAttention	https://arxiv.org/abs/2205.14135	FlashAttention: Fast and Memory-Efficient Exact Attention with IO-Awareness	arXiv 2205.14135
+moe	疎な MoE	https://arxiv.org/abs/1701.06538	Outrageously Large Neural Networks: The Sparsely-Gated Mixture-of-Experts Layer	arXiv 1701.06538
+switch	Switch	https://arxiv.org/abs/2101.03961	Switch Transformers: Scaling to Trillion Parameter Models with Simple and Efficient Sparsity	arXiv 2101.03961
+spec	投機的生成	https://arxiv.org/abs/2211.17192	Fast Inference from Transformers via Speculative Decoding	arXiv 2211.17192
+lost	Lost in the Middle	https://arxiv.org/abs/2307.03172	Lost in the Middle: How Language Models Use Long Contexts	arXiv 2307.03172
+ruler	RULER	https://arxiv.org/abs/2404.06654	RULER: What's the Real Context Size of Your Long-Context Language Models?	arXiv 2404.06654
+aa	AA・総合表	https://artificialanalysis.ai/leaderboards/models	LLM Leaderboard · Intelligence Index v5.1	Artificial Analysis｜総合表
+aav	AA・v5.1	https://artificialanalysis.ai/articles/artificial-analysis-intelligence-index-v5-1	Announcing Artificial Analysis Intelligence Index v5.1	Artificial Analysis｜2026.12.18
+evalm	MMLU	https://arxiv.org/abs/2009.03300	Measuring Massive Multitask Language Understanding	arXiv 2009.03300
+mmlup	MMLU-Pro	https://arxiv.org/abs/2406.01574	MMLU-Pro: A More Robust and Challenging Multi-Task Language Understanding Benchmark	arXiv 2406.01574
+gqa2	GPQA	https://arxiv.org/abs/2311.12022	GPQA: A Graduate-Level Google-Proof Q&A Benchmark	arXiv 2311.12022
+gsm	GSM8K	https://arxiv.org/abs/2110.14168	Training Verifiers to Solve Math Word Problems	arXiv 2110.14168
+univ	Universal Transformer	https://arxiv.org/abs/1807.03819	Universal Transformers	arXiv 1807.03819
+miAA	MiMo・AA	https://artificialanalysis.ai/models/mimo-v2-6-pro	MiMo-V2.6-Pro · Intelligence, Performance & Price Analysis	Artificial Analysis｜機種別
+dmoe	DeepSeekMoE	https://arxiv.org/abs/2401.06066	DeepSeekMoE: Towards Ultimate Expert Specialization in Mixture-of-Experts Language Models	arXiv 2401.06066
+dv2	DeepSeek V2	https://arxiv.org/abs/2405.04434	DeepSeek-V2: A Strong, Economical, and Efficient Mixture-of-Experts Language Model	arXiv 2405.04434
+dv3	V3	https://arxiv.org/abs/2412.19437	DeepSeek-V3 Technical Report	arXiv 2412.19437
+dsr	R1	https://arxiv.org/abs/2501.12948	DeepSeek-R1: Incentivizing Reasoning Capability in LLMs via Reinforcement Learning	arXiv 2501.12948
+rl	R1 配布元	https://huggingface.co/deepseek-ai/DeepSeek-R1	deepseek-ai/DeepSeek-R1	Hugging Face｜モデルカード
+dsa	V3.2	https://arxiv.org/abs/2512.02556	DeepSeek-V3.2: Pushing the Frontier of Open Large Language Models	arXiv 2512.02556
+dv4	V4 Pro	https://huggingface.co/deepseek-ai/DeepSeek-V4-Pro	deepseek-ai/DeepSeek-V4-Pro	Hugging Face｜モデルカード
+v4doc	V4 構造	https://huggingface.co/docs/transformers/v5.23.0/en/model_doc/deepseek_v4	DeepSeek-V4	Hugging Face｜Transformers v5.23.0
+yoco	YOCO	https://arxiv.org/abs/2405.05254	You Only Cache Once: Decoder-Decoder Architectures for Language Models	arXiv 2405.05254
+ds41	V4.1 論文	https://arxiv.org/html/2609.19969v1	DeepSeek-V4.1-Flash: Pushing the Limits of KV Cache Compression	arXiv 2609.19969v1
+ds41c	V4.1 Flash	https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash	deepseek-ai/DeepSeek-V4.1-Flash	Hugging Face｜モデルカード
+ds1214	1214 版	https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214	deepseek-ai/DeepSeek-V4.1-Flash-1214	Hugging Face｜モデルカード
+dsc	1214 設定	https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214/blob/main/config.json	deepseek-ai/DeepSeek-V4.1-Flash-1214	Hugging Face｜config.json
+engram	Engram	https://arxiv.org/abs/2601.07372	Conditional Memory via Scalable Lookup: A New Axis of Sparsity for Large Language Models	arXiv 2601.07372
+ix	IndexCache	https://arxiv.org/abs/2603.12201	IndexCache: Accelerating Sparse Attention via Cross-Layer Index Reuse	arXiv 2603.12201
+dan	線形注意	https://arxiv.org/abs/2006.16236	Transformers are RNNs: Fast Autoregressive Transformers with Linear Attention	arXiv 2006.16236
+k2	Kimi K2	https://arxiv.org/abs/2507.20534	Kimi K2: Open Agentic Intelligence	arXiv 2507.20534
+kthink	K2 Thinking	https://huggingface.co/moonshotai/Kimi-K2-Thinking	moonshotai/Kimi-K2-Thinking	Hugging Face｜モデルカード
+k25	K2.5	https://huggingface.co/moonshotai/Kimi-K2.5	moonshotai/Kimi-K2.5	Hugging Face｜モデルカード
+k26	K2.6	https://huggingface.co/moonshotai/Kimi-K2.6	moonshotai/Kimi-K2.6	Hugging Face｜モデルカード
+delta	DeltaNet	https://arxiv.org/abs/2406.06484	Parallelizing Linear Transformers with the Delta Rule over Sequence Length	arXiv 2406.06484
+gdn	Gated DeltaNet	https://arxiv.org/abs/2412.06464	Gated Delta Networks: Improving Mamba2 with Delta Rule	arXiv 2412.06464
+kda	Kimi Linear	https://arxiv.org/abs/2510.26692	Kimi Linear: An Expressive, Efficient Attention Architecture	arXiv 2510.26692
+attnres	AttnRes	https://arxiv.org/abs/2603.15031	Attention Residuals	arXiv 2603.15031
+k3rep	K3 論文	https://arxiv.org/html/2607.24653v1	Kimi K3: Open Frontier Intelligence	arXiv 2607.24653v1
+k3	K3 仕様	https://huggingface.co/moonshotai/Kimi-K3	moonshotai/Kimi-K3	Hugging Face｜モデルカード
+k31	K3.1 Pro	https://huggingface.co/moonshotai/Kimi-K3.1-Pro	moonshotai/Kimi-K3.1-Pro	Hugging Face｜モデルカード
+k31c	K3.1 設定	https://huggingface.co/moonshotai/Kimi-K3.1-Pro/blob/main/config.json	moonshotai/Kimi-K3.1-Pro	Hugging Face｜config.json
+mhc	mHC	https://arxiv.org/abs/2512.24880	mHC: Manifold-Constrained Hyper-Connections	arXiv 2512.24880
+gl5	GLM-5	https://huggingface.co/zai-org/GLM-5	zai-org/GLM-5	Hugging Face｜モデルカード
+glm	GLM-5.3-Flash	https://huggingface.co/zai-org/GLM-5.3-Flash	zai-org/GLM-5.3-Flash	Hugging Face｜モデルカード
+glmc	GLM 設定	https://huggingface.co/zai-org/GLM-5.3-Flash/blob/main/config.json	zai-org/GLM-5.3-Flash	Hugging Face｜config.json
+ag53	GLM の復元試験	https://arxiv.org/html/2609.15030v1	Validating Hybrid-State Cache Recovery for GLM-5.3-Flash with vLLM and LMCache	arXiv 2609.15030v1
+ling31	Ling 3.1	https://huggingface.co/inclusionAI/Ling-3.1-flash-1019	inclusionAI/Ling-3.1-flash-1019	Hugging Face｜モデルカード
+ling	Ling 3.2	https://huggingface.co/inclusionAI/Ling-3.2-flash	inclusionAI/Ling-3.2-flash	Hugging Face｜モデルカード
+inkold	Inkling-Small	https://thinkingmachines.ai/model-card/inkling-small/	Inkling-Small Model Card	Thinking Machines Lab
+ink	Inkling 2 Small	https://thinkingmachines.ai/model-card/inkling-2-small/	Inkling 2 Small Model Card	Thinking Machines Lab
+inknews	Small 発表	https://thinkingmachines.ai/news/inkling-2-small/	Introducing Inkling 2 Small	Thinking Machines Lab
+inksc	Small 設定	https://huggingface.co/thinkingmachines/Inkling-2-Small/blob/main/config.json	thinkingmachines/Inkling-2-Small	Hugging Face｜config.json
+inkmini	Inkling 2 Mini	https://thinkingmachines.ai/model-card/inkling-2-mini/	Inkling 2 Mini Model Card	Thinking Machines Lab
+newsmini	ループ実験	https://thinkingmachines.ai/news/inkling-2-mini/	Introducing Inkling 2 Mini	Thinking Machines Lab
+inkmc	Mini 設定	https://huggingface.co/thinkingmachines/Inkling-2-Mini/blob/main/config.json	thinkingmachines/Inkling-2-Mini	Hugging Face｜config.json
+m7	Mistral 7B	https://arxiv.org/abs/2310.06825	Mistral 7B	arXiv 2310.06825
+mix	Mixtral	https://arxiv.org/abs/2401.04088	Mixtral of Experts	arXiv 2401.04088
+gdprod	DeltaProduct	https://arxiv.org/abs/2502.10297	DeltaProduct: Improving State-Tracking in Linear RNNs via Householder Products	arXiv 2502.10297
+mistral	Mistral 5	https://mistral.ai/news/mistral-5/	Mistral 5. Nano and Flash	Mistral AI｜製品発表
+flash	Flash	https://huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview	mistralai/NemoChonk-Flash-422B-A24B-Preview	Hugging Face｜モデルカード
+flashc	Flash 設定	https://huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview/blob/main/params.json	mistralai/NemoChonk-Flash-422B-A24B-Preview	Hugging Face｜params.json
+nano	Nano	https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview	mistralai/NemoChonk-Nano-95B-A7B-Preview	Hugging Face｜モデルカード
+nanoc	Nano 設定	https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview/blob/main/params.json	mistralai/NemoChonk-Nano-95B-A7B-Preview	Hugging Face｜params.json
+short	Raschka 解説	https://sebastianraschka.com/blog/2026/mistral-5-architecture-notes.html	Mistral 5 Architecture Notes	Sebastian Raschka｜第三者解説
+ergo	Ergo	https://huggingface.co/Amazon-FMR/Ergo	Amazon-FMR/Ergo	Hugging Face｜モデルカード
+ergooff	Amazon 発表	https://www.aboutamazon.com/amazon-ergo	Introducing Amazon Ergo: A fast, cost-effective open-weights model	Amazon｜製品発表
+ergojson	Ergo 設定	https://huggingface.co/Amazon-FMR/Ergo/blob/main/config.json	Amazon-FMR/Ergo	Hugging Face｜config.json
+ergod	Ergo 解説	https://huggingface.co/docs/transformers/model_doc/ergo	Ergo	Hugging Face｜Transformers
+hy3	Hy3 Preview	https://huggingface.co/tencent/Hy3-preview	tencent/Hy3-preview	Hugging Face｜モデルカード
+hy4	Hy4	https://huggingface.co/tencent/Hy4	tencent/Hy4	Hugging Face｜モデルカード
+mimof	MiMo V2 Flash	https://huggingface.co/XiaomiMiMo/MiMo-V2-Flash	XiaomiMiMo/MiMo-V2-Flash	Hugging Face｜モデルカード
+mimo25	MiMo V2.5	https://huggingface.co/XiaomiMiMo/MiMo-V2.5	XiaomiMiMo/MiMo-V2.5	Hugging Face｜モデルカード
+mimo	MiMo Pro RL	https://huggingface.co/XiaomiMiMo/MiMo-V2.6-Pro-RL	XiaomiMiMo/MiMo-V2.6-Pro-RL	Hugging Face｜モデルカード
+mimoc	MiMo 設定	https://huggingface.co/XiaomiMiMo/MiMo-V2.6-Pro-RL/blob/main/config.json	XiaomiMiMo/MiMo-V2.6-Pro-RL	Hugging Face｜config.json
+step35	Step 3.5	https://huggingface.co/stepfun-ai/Step-3.5-Flash	stepfun-ai/Step-3.5-Flash	Hugging Face｜モデルカード
+prev	Step 5 Preview	https://platform.stepfun.ai/blog/inside-step-5-preview	Inside Step 5 Preview	StepFun｜開発者向け記事
+step	Step 5	https://www.stepfun.com/step-5/	Step 5	StepFun｜製品発表
+mi01	MiniMax-01	https://huggingface.co/MiniMaxAI/MiniMax-Text-01	MiniMaxAI/MiniMax-Text-01	Hugging Face｜モデルカード
+m3	MiniMax M3	https://huggingface.co/MiniMaxAI/MiniMax-M3	MiniMaxAI/MiniMax-M3	Hugging Face｜モデルカード
+m4	M4	https://www.minimax.io/blog/m4	MiniMax M4: The Intelligence Frontier Under Compute Constraints	MiniMax Research
+mfs	MFlashKV	https://www.minimax.io/blog/mflashkv-open	MiniMax Open-Sources MFlashKV	MiniMax Research
+glimmer	Muse Glimmer	https://huggingface.co/docs/transformers/main/model_doc/muse_glimmer	MuseGlimmer	Hugging Face｜Transformers
+spark	Spark Open	https://huggingface.co/meta-models/Muse-Spark-Open-816B-A42B	meta-models/Muse-Spark-Open-816B-A42B	Hugging Face｜モデルカード
+sparkhf	構造解説	https://huggingface.co/blog/meta-muse-spark-open	Welcome Muse Spark Open: open-weight frontier multimodal mixture-of-experts model from Meta	Hugging Face｜技術解説
+sparkm	Meta 発表	https://research.meta.ai/blog/muse-spark-open	Introducing Muse Spark Open, The Most Capable US Open-Weight Model to Date	Meta｜公開資料
+muse	Muse Wonder	https://research.meta.ai/blog/muse-wonder	Muse Wonder: A Frontier Model For Personal & Professional AI Agents	Meta｜公開資料
+hippo	HiPPO	https://arxiv.org/abs/2008.07669	HiPPO: Recurrent Memory with Optimal Polynomial Projections	arXiv 2008.07669
+s4	S4	https://arxiv.org/abs/2111.00396	Efficiently Modeling Long Sequences with Structured State Spaces	arXiv 2111.00396
+mamba	Mamba	https://arxiv.org/abs/2312.00752	Mamba: Linear-Time Sequence Modeling with Selective State Spaces	arXiv 2312.00752
+mamba2	Mamba-2	https://arxiv.org/abs/2405.21060	Transformers are SSMs: Generalized Models and Efficient Algorithms Through Structured State Space Duality	arXiv 2405.21060
+mamba3	Mamba-3	https://arxiv.org/abs/2603.15569	Mamba-3: Improved Sequence Modeling using State Space Principles	arXiv 2603.15569
+mammix	8 B 比較	https://arxiv.org/abs/2406.07887	An Empirical Study of Mamba-based Language Models	arXiv 2406.07887
+jamba	Jamba	https://arxiv.org/abs/2403.19887	Jamba: A Hybrid Transformer-Mamba Language Model	arXiv 2403.19887
+nemo	Nemotron 3 Super	https://arxiv.org/abs/2604.12374	Nemotron 3 Super: Open, Efficient Mixture-of-Experts Hybrid Mamba-Transformer Model for Agentic Reasoning	arXiv 2604.12374
+mamba3hc	NVIDIA 配布元	https://huggingface.co/nvidia/NVIDIA-Nemotron-3-Super-120B-A12B-BF16	nvidia/NVIDIA-Nemotron-3-Super-120B-A12B-BF16	Hugging Face｜モデルカード
+falcon	Falcon Mamba	https://huggingface.co/tiiuae/falcon-mamba-7b	tiiuae/falcon-mamba-7b	Hugging Face｜モデルカード
+fh	Falcon-H1	https://huggingface.co/tiiuae/Falcon-H1-7B-Base	tiiuae/Falcon-H1-7B-Base	Hugging Face｜モデルカード
+fhp	H1 論文	https://arxiv.org/html/2507.22448v1	Falcon-H1: A Family of Hybrid-Head Language Models Redefining Efficiency and Performance	arXiv 2507.22448v1
+xlstm	xLSTM	https://arxiv.org/abs/2405.04517	xLSTM: Extended Long Short-Term Memory	arXiv 2405.04517
+rwkv	RWKV	https://arxiv.org/abs/2305.13048	RWKV: Reinventing RNNs for the Transformer Era	arXiv 2305.13048
+rw6	RWKV-5/6	https://arxiv.org/abs/2404.05892	Eagle and Finch: RWKV with Matrix-Valued States and Dynamic Recurrence	arXiv 2404.05892
+rw7	RWKV-7	https://arxiv.org/abs/2503.14456	RWKV-7 "Goose" with Expressive Dynamic State Evolution	arXiv 2503.14456
+hyena	Hyena	https://arxiv.org/abs/2302.10866	Hyena Hierarchy: Towards Larger Convolutional Language Models	arXiv 2302.10866
+liq2	LFM2	https://huggingface.co/LiquidAI/LFM2-1.2B	LiquidAI/LFM2-1.2B	Hugging Face｜モデルカード
+liq	LFM2.5	https://huggingface.co/LiquidAI/LFM2.5-1.2B-Instruct	LiquidAI/LFM2.5-1.2B-Instruct	Hugging Face｜モデルカード
+byte	ByT5	https://arxiv.org/abs/2105.13626	ByT5: Towards a token-free future with pre-trained byte-to-byte models	arXiv 2105.13626
+blt	BLT	https://arxiv.org/abs/2412.09871	Byte Latent Transformer: Patches Scale Better Than Tokens	arXiv 2412.09871
+bit	BitNet	https://arxiv.org/abs/2310.11453	BitNet: Scaling 1-bit Transformers for Large Language Models	arXiv 2310.11453
+bit158	b1.58	https://arxiv.org/abs/2402.17764	The Era of 1-bit LLMs: All Large Language Models are in 1.58 Bits	arXiv 2402.17764
+bitnew	2B4T	https://arxiv.org/abs/2504.12285	BitNet b1.58 2B4T Technical Report	arXiv 2504.12285
+rag	RAG	https://arxiv.org/abs/2005.11401	Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks	arXiv 2005.11401
+retro	RETRO	https://arxiv.org/abs/2112.04426	Improving language models by retrieving from trillions of tokens	arXiv 2112.04426
+ttt	TTT	https://arxiv.org/abs/2407.04620	Learning to (Learn at Test Time): RNNs with Expressive Hidden States	arXiv 2407.04620
+titans	Titans	https://arxiv.org/abs/2501.00663	Titans: Learning to Memorize at Test Time	arXiv 2501.00663
+e2e	TTT-E2E	https://arxiv.org/abs/2512.23675	End-to-End Test-Time Training for Long Context	arXiv 2512.23675
+huginn	Huginn	https://arxiv.org/abs/2502.05171	Scaling up Test-Time Compute with Latent Reasoning: A Recurrent Depth Approach	arXiv 2502.05171
+hugo	Huginn 配布元	https://huggingface.co/tomg-group-umd/huginn-0125	tomg-group-umd/huginn-0125	Hugging Face｜モデルカード
+ddpm	DDPM	https://arxiv.org/abs/2006.11239	Denoising Diffusion Probabilistic Models	arXiv 2006.11239
+d3pm	D3PM	https://arxiv.org/abs/2107.03006	Structured Denoising Diffusion Models in Discrete State-Spaces	arXiv 2107.03006
+mdlm	MDLM	https://arxiv.org/abs/2406.07524	Simple and Effective Masked Diffusion Language Models	arXiv 2406.07524
+llada	LLaDA	https://arxiv.org/abs/2502.09992	Large Language Diffusion Models	arXiv 2502.09992
+dream	Dream	https://arxiv.org/abs/2508.15487	Dream 7B: Diffusion Large Language Models	arXiv 2508.15487
+bd	Block Diffusion	https://arxiv.org/abs/2503.09573	Block Diffusion: Interpolating Between Autoregressive and Diffusion Language Models	arXiv 2503.09573
+llada2	LLaDA 2.0	https://arxiv.org/abs/2512.15745	LLaDA2.0: Scaling Up Diffusion Language Models to 100B	arXiv 2512.15745
+llada21	LLaDA 2.1	https://arxiv.org/abs/2602.08676	LLaDA2.1: Speeding Up Text Diffusion via Token Editing	arXiv 2602.08676
+dreamrea	DreamReasoner	https://arxiv.org/abs/2606.19257	DreamReasoner-8B: Block-Size Curriculum Learning for Diffusion Reasoning Models	arXiv 2606.19257
+gemcard	Google 仕様	https://ai.google.dev/gemma/docs/diffusiongemma/model_card	DiffusionGemma model card	Google｜Gemma Docs
+diffgem	Google 発表	https://deepmind.google/models/gemma/diffusiongemma/	DiffusionGemma	Google DeepMind｜製品発表
+gemtest	確定順の分析	https://arxiv.org/abs/2606.14620	Neither Parallel Nor Sequential: How DiffusionGemma Actually Commits Tokens	arXiv 2606.14620
+mercury	Mercury 2	https://www.inceptionlabs.ai/blog/introducing-mercury-2	Introducing Mercury 2	Inception｜製品発表
+mercury3	Mercury 3	https://www.inceptionlabs.ai/blog/introducing-mercury-3	Diffusion at Scale: Introducing Mercury 3	Inception｜製品発表
+glad	GLaD	https://arxiv.org/abs/2612.20502	GLaD: Global Latent Diffusion for Flexible Reasoning	arXiv 2612.20502
