@@ -1,124 +1,57 @@
 #import "design.typ": *
-#leaf("measure",[02　　性能の物差し],[何ができれば「高性能」なのか],"aa aav lost",main:true,accent:sky)[
-  #lead[長い引き継ぎから棚を見つける。移動履歴を表にする。望遠鏡の不調を説明する。どれも同じ言語で頼めるが、正解にたどり着くための能力は違う。]
 
-  #sub[一つの指数は、たくさんの仕事をまとめたもの]
-  本書の総合指数は、第三者評価機関 Artificial Analysis（AA）が2026年12月18日に発表した Intelligence Index v5.1。実務文書、ソフトウェア開発、科学、知識など9評価を重み付きでまとめた指標だ。高いほどよい。40点だから全問題の40％に正解した、とは読めない。
+#leaf("index",[02　比較対象],[15機種の総合評価と公開範囲],"aa aav ds41 miAA inkmini m4 step muse",main:true)[
+  #small[Artificial Analysis（AA）Intelligence Index v5.1。2026年12月20日取得。実務・科学など9評価の加重指数で、高いほど良い。B は10億パラメータ。機種名から各節へ移動できる。]
 
-  #fig([課題を替えると、優劣も入れ替わる　／　AA v5.1],[各段は0〜100％。上は全要件を満たした課題の割合、下は物理研究の評価得点率。GPT-6.3 Astra は max 設定。])[
-    #txt([GDP.pdf v1.1　　資料を読み、求められた成果物を作る],bold:true)
-    #bar([Kimi K3.1 Pro],50.6,100,[50.6％])
-    #bar([GPT-6.3 Astra],47.6,100,[47.6％],color:sky)
+  #small[AA 26点以上で配布系列を確認した候補に、反復構造を持つ Inkling 2 Mini と、比較対象として選定した重み非公開の4機種を加えた。全モデルの順位表ではない。]
+
+  #dat((2fr,0.43fr,0.95fr,1.17fr,1.22fr),
+  [機種],[AA],[配布条件],[総数 / 有効 B],[機構・評価対象],
+  link(<muse>)[#txt([Muse Wonder Full＊],sz:9pt,color:sea,bold:true)],[46],[非公開],[—],[汎化性能の評価],
+  link(<kimi>)[#txt([Kimi K3.1 Pro],sz:9pt,color:sea,bold:true)],[43],[独自],[2,800 / 104],[KDA・DSA],
+  link(<step>)[#txt([MiniMax M4＊],sz:9pt,color:sea,bold:true)],[43],[非公開],[2,740 / 66],[MSA2],
+  link(<muse>)[#txt([Muse Wonder＊],sz:9pt,color:sea,bold:true)],[40],[非公開],[—],[会話間の記憶],
+  link(<ced>)[#txt([DeepSeek V4.1 Flash 1214＊],sz:9pt,color:sea,bold:true)],[38],[MIT],[552 / 8・16],[CED・CSA2],
+  link(<mistral>)[#txt([Mistral 5 Flash＊],sz:9pt,color:sea,bold:true)],[37],[独自],[422.1 / 24.1],[GDP・MQA],
+  link(<step>)[#txt([Step 5],sz:9pt,color:sea,bold:true)],[36],[非公開],[—],[ブロック選択],
+  link(<ergo>)[#txt([Amazon Ergo],sz:9pt,color:sea,bold:true)],[35],[独自],[1,100 / 55],[局所・全域],
+  link(<mistral>)[#txt([Mistral 5 Nano＊],sz:9pt,color:sea,bold:true)],[33],[独自],[95.2 / 6.7],[GDP・MQA],
+  link(<hy>)[#txt([Tencent Hy4],sz:9pt,color:sea,bold:true)],[32],[独自],[770 / 49],[索引共有],
+  link(<glm>)[#txt([Ling 3.2 Flash],sz:9pt,color:sea,bold:true)],[29],[MIT],[560 / 25],[KDA・MLA],
+  link(<ink>)[#txt([Inkling 2 Small],sz:9pt,color:sea,bold:true)],[28],[Apache 2.0],[594 / 17],[局所・全域],
+  link(<ergo>)[#txt([MiMo-V2.6-Pro],sz:9pt,color:sea,bold:true)],[27],[要照合],[約1,000 / 42],[局所・全域],
+  link(<glm>)[#txt([GLM-5.3-Flash＊],sz:9pt,color:sea,bold:true)],[26],[MIT],[320 / 18],[DSA・mHC],
+  link(<ink>)[#txt([Inkling 2 Mini],sz:9pt,color:sea,bold:true)],[19],[Apache 2.0],[26.4 / 5.4],[層の反復])
+
+  #small[＊は max 設定。独自は配布条件がモデル固有、非公開は重みの配布を確認できない機種。公開の判定は重みを対象とし、学習データの公開は要件に含めていない。]
+
+  #small[DeepSeek の規模は初版の言語部で、有効数は入力時と生成時の順。Hy4 は言語部、Mini は反復を含む延べ数。MiMo の指数と公開 RL 版の対応は未確認。]
+]
+
+#leaf("atlas",[02　比較対象],[局所注意・線形注意と広域参照の配置],"k31c glmc inksc inkmc ergojson mimoc")[
+  広域参照層の比率が近いモデルでも、広域層の間に使う演算は異なる。以下は配布された設定ファイルから各層の方式を抽出し、入力側から順に並べた結果である。
+
+  #fig([公開された層配置　／　1区画が1層、左端が第1層],[各行は同じ縮尺。Mini は重みを保存している24層を表示し、中央12層の追加実行は省略。])[
+    #let row(n,far,c) = grid(columns:(1fr,)*93,column-gutter:0.55pt,..range(n).map(i=>rect(width:100%,height:14pt,fill:if far(i+1){rust}else{c},stroke:none)))
+    #txt([Kimi K3.1 Pro　　93層中24層が DSA],bold:true)
+    #row(93,i=>calc.rem(i,4)==0 or i==93,sea)
+    #txt([GLM-5.3-Flash　　45層中11層が DSA],bold:true)
+    #row(45,i=>calc.rem(i,4)==0,sea)
+    #txt([Inkling 2 Small　　48層中8層が広域],bold:true)
+    #row(48,i=>calc.rem(i,6)==0,sky)
+    #txt([Inkling 2 Mini　　24層中4層が広域],bold:true)
+    #row(24,i=>calc.rem(i,6)==0,sky)
+    #txt([Amazon Ergo　　64層中16層が広域],bold:true)
+    #row(64,i=>calc.rem(i,4)==0,sky)
+    #txt([MiMo-V2.6-Pro-RL　　70層中10層が広域],bold:true)
+    #row(70,i=>(1,8,16,24,32,40,48,56,63,70).contains(i),sky)
     #v(6pt)
-    #txt([FrontierPhysics　　物理の研究課題を解き、論文にまとめる],bold:true)
-    #bar([Kimi K3.1 Pro],5,100,[5.0％])
-    #bar([GPT-6.3 Astra],35.2,100,[35.2％],color:sky)
+    #swatch(sea) 状態更新型の線形注意　　#swatch(sky) 局所の窓　　#swatch(rust) 広域参照
   ]
 
-  前者は元の PDF 上で作業し、AI が5回の採点で要件の充足を調べる。後者では物理学者が作った9分野54課題に、文献調査や分析から取り組む。モデルが外部の道具を使って仕事を進めるときは、どの道具を使えるか、何回試せるかも成績を左右する。
+  #sub[Kimi と Ergo の比較]
 
-  #sub[一つの作業だけで選ぶなら]
-  納品する書類を100件作る場合、上の50.6％をそのまま自分の仕事の成功率に使えるだろうか。書式も採点基準も違う。似た書類を少数選び、自分で確認できる合格条件を先に決めるほうが確かだ。
+  Kimi K3.1 Pro は線形注意で過去を固定次元の状態に集約し、広域層で索引が選んだ位置を参照する。Ergo は局所層で近傍の位置別表現を保持し、広域層で全履歴を参照する。
 
-  #detail([ここからの読み方])[各製品の比較には同じ版の総合指数を使う。研究段階の設計は、原論文で同じ問題を解いた比較相手と並べる。個別試験の正答率を総合指数に換算することはしない。]
-]
-
-#leaf("scores",[02　　数値を読むための小休止],[正解しても、予測には差がある],"gpt evalm kda",accent:sky)[
-  「青い箱は棚」と続けたとき、「C」を選んだモデルが二つあった。一方は「C」に大きく傾き、もう一方は「A」とほぼ半々だった。どちらも正解が同じなら、学習がどれだけ進んだかは何で測ればよいだろう。
-
-  #fig([同じ正答率でも、正解にどれだけ確率を配ったかが違う],[候補を三つに限定した作例。最大の確率を選べば、どちらも C を返す。])[
-    #grid(columns:(64pt,1fr),gutter:5pt,align:left+horizon,
-      [モデル 甲],grid(columns:(80fr,10fr,10fr),node([C　80％],sea,white),node([A],sky,white),node([B],rust,white)),
-      [モデル 乙],grid(columns:(45fr,44fr,11fr),node([C　45％],sea,white),node([A　44％],sky,white),node([B],rust,white)))
-  ]
-
-  #sub[パープレキシティという「迷い」の尺度]
-  正解にどれほど確率を置けたかを、文章全体で測るのが *PPL* だ。毎回四つの候補に均等に確率を振り、その中に必ず正解があれば PPL は4になる。1に近いほど、実際に続いた語をよく予測したことになる。
-
-  #fig([正解が二つ続く場合を手で計算する],[正解の確率を掛けたあと、同じ確率が2回続いたとしたらいくつになるかを求める。これが二つの数の幾何平均。])[
-    #flow(node([1語目に 1/2]),node([2語目に 1/8]),node([続く確率 1/16],sky,white))
-    #align(center)[1/4 × 1/4 ＝ 1/16　　同じ確率に直すと一語当たり 1/4]
-    #node([その逆数が PPL　　1 ÷ (1/4) ＝ 4],sea,white)
-  ]
-
-  #sub[数が同じなら、比べられるか]
-  「C04」を一度で当てるか、「C」と「04」に分けて当てるかで、一回の予測が意味するものは変わる。文章が違えば難しさも変わる。PPL は同じ分割規則、同じ評価用文章、同じ文脈条件で比べたい。
-
-  #detail([もう一つの落とし穴])[正答率が40％から50％に上がったら、差は10ポイント。元の40％を基準にした相対的な増加は25％だ。本書では正答率どうしの引き算を「ポイント」と書く。]
-]
-
-#leaf("openrank",[02　　性能の物差し　／　2026年12月20日調査],[重みを入手できるモデルを比べる],"aa aav ds41 inkmini miAA",accent:sky)[
-  総合指数26点以上から重みが入手できる系列を選び、比較用に Inkling 2 Mini も加えた。*総数* はモデルが持つ重みの規模、*有効* は1トークンの処理で使う規模。単位はどちらも B（10億個）。1,000 B が1兆個、つまり 1 T に当たる。
-
-  #dat((1.8fr,0.46fr,0.66fr,0.75fr,0.85fr),
-    [モデル],[指数],[総数],[有効],[重み条件],
-    link(label("k31"))[#txt([Kimi K3.1 Pro],color:sea,sz:9.45pt)],[*43*],[2,800],[104],[独自],
-    link(label("csa"))[#txt([DeepSeek V4.1 Flash 1214¹],color:sea,sz:9.45pt)],[*38*],[552],[8 / 16],[MIT],
-    link(label("mistral"))[#txt([Mistral 5 Flash],color:sea,sz:9.45pt)],[*37*],[422.1],[24.1],[独自],
-    link(label("ergo"))[#txt([Amazon Ergo],color:sea,sz:9.45pt)],[*35*],[1,100],[55],[独自],
-    link(label("shortcut"))[#txt([Mistral 5 Nano],color:sea,sz:9.45pt)],[*33*],[95.2],[6.7],[独自],
-    link(label("hy"))[#txt([Tencent Hy4²],color:sea,sz:9.45pt)],[*32*],[770],[49],[独自],
-    link(label("ling"))[#txt([Ling 3.2 Flash],color:sea,sz:9.45pt)],[*29*],[560],[25],[MIT],
-    link(label("ink"))[#txt([Inkling 2 Small],color:sea,sz:9.45pt)],[*28*],[594],[17],[Apache 2.0],
-    link(label("mimo"))[#txt([MiMo-V2.6-Pro³],color:sea,sz:9.45pt)],[*27*],[約1,000],[42],[版に注意],
-    link(label("glm"))[#txt([GLM-5.3-Flash],color:sea,sz:9.45pt)],[*26*],[320],[18],[MIT],
-    link(label("mini"))[#txt([Inkling 2 Mini⁴],color:sea,sz:9.45pt)],[*19*],[26.4],[5.4],[Apache 2.0])
-  #small[AA の max 設定は DeepSeek、Mistral の両機、GLM。ほかは総合表の表示名に準拠。Mistral の仕様は配布元が Preview と呼ぶ版。機種名を押すと構造と出典が読める。]
-
-  #sub[表を読むための四つの注意]
-  #small[1　DeepSeek は初版の言語本体。別に196 Bの検索用記憶がある。有効は入力時と生成時。1214版の独立した再集計は未確認。
-    #linebreak()2　Hy4 は言語本体。画像処理や下書き役を除いた値。
-    #linebreak()3　MiMo は AA 上の機種。MIT で配布された Pro-RL と同一の重みかは未確認。
-    #linebreak()4　Mini は繰り返し計算を込みで数える。固有の重みのうち一度通る場合は3.4 B。]
-  #note([公開条件])[重みを入手できること、商用利用の条件、学習手順を第三者が再現できることは別々に確認したい。MIT や Apache 2.0 は配布元が重みに表示する名称。Kimi のように商用に条件のあるものも含む。]
-]
-
-#leaf("closedrank",[02　　性能の物差し　／　比較対象],[重みが見えないとき、何を学べるか],"aa aav m4 step muse spark",accent:sky)[
-  性能表だけから層の作りを逆算することはできない。だが、処理のどこに時間がかかったか、どんな変更で改善したかを解説する開発元もある。比較に選んだのは、そんな手掛かりがある三つの系列だ。
-
-  #dat((1.15fr,0.4fr,1.7fr),
-    [モデル],[指数],[公表資料で検討できること],
-    link(label("wonder"))[#txt([Muse Wonder Full],color:sea,sz:9.45pt)],[46],[未知の仕事への応用と推論量],
-    link(label("minimax"))[#txt([MiniMax M4],color:sea,sz:9.45pt)],[43],[読む範囲と記憶装置の使い分け],
-    link(label("wonder"))[#txt([Muse Wonder],color:sea,sz:9.45pt)],[40],[会話をまたぐ記憶と長い作業],
-    link(label("step"))[#txt([Step 5],color:sea,sz:9.45pt)],[36],[近くを細かく、遠くを塊で読む])
-  #small[Step 5 以外は max。比較の目安として、同じ版で Claude Fable 5.2（max、必要時に代替モデルへ切り替える標準設定）は62、GPT-6.3 Astra（max）は61。ここでは両者の内部構造は推定しない。]
-
-  #sub[同じ点でも、必要な費用は違う]
-  #fig([総合指数が同じ二機種を選ぶ　／　1課題当たりの米ドル],[AA の試験構成で重み付けした利用料金。自前の計算機で動かす原価でも、毎回固定で請求される額でもない。横軸は0〜5ドル。])[
-    #bar([Kimi　43点],4.59,5,[4.59ドル])
-    #bar([M4　43点],1.91,5,[1.91ドル],color:sky)
-  ]
-
-  思考を長く続ける設定や、失敗した後にやり直せる仕組みは、難問を解く助けになる一方で費用を増やす。max は各提供元が設けた推論量の設定だ。別会社の max 同士が同じ計算量を使う保証はない。
-
-  #view[同点の二機種を選ぶ場面なら、私は自分の仕事に近い課題の内訳を先に見る。それから料金、待ち時間、再現性を調べる。1点の差を設計の優劣に結び付けるには、ばらつきの情報も欲しい。]
-]
-
-#leaf("taxonomy",[02　　設計の地図],[同じ長文を、どう切り分けて読むか],"m7 dsa kda tr",accent:sky)[
-  #lead[100万トークンを受け付けると聞いても、各層で100万個の記録を見直しているとは限らない。以下は、一番右の位置から過去を見たときの違いだ。]
-
-  #fig([12個の位置から情報を取り出す四つの例],[各段は同じ入力を別の方法で処理した図。残しておく量と1回に読む量は別々に考えよう。])[
-    #txt([全体を見る　　すべての位置を参照],bold:true)
-    #stripe((sea,)*12)
-    #txt([窓を動かす　　直近の4個だけを参照],bold:true)
-    #stripe((rule,)*8+(sky,)*4)
-    #txt([疎に選ぶ　　今の質問に合った4個を参照],bold:true)
-    #stripe(range(12).map(i=>if (0,4,8,11).contains(i){rust}else{rule}))
-    #txt([状態にまとめる　　古い情報は状態を介して影響する],bold:true)
-    #flow(node([ここまでの状態]),node([最新の入力]),node([次の状態],sea,white))
-  ]
-
-  #dat((1.3fr,1fr,1fr,1fr),
-    [図の一層・一回分],[全体を見る],[窓を動かす],[疎に選ぶ],
-    [保管する位置数],[12],[4],[12],
-    [詳しく読む位置数],[12],[4],[4])
-  #small[窓の外は捨て、疎な方式は全位置を保管する例。候補を決める作業は含めない。状態型の保管量は「何位置分」という形では表せない。]
-
-  #sub[どこで情報を失う可能性があるか]
-  窓を動かす方式では、窓の外の記録をその層から直接読めない。複数の層を通って伝わることはある。疎に選ぶ方式は、遠い一行まで手が届く代わりに、入口の選別を間違えると、精密な計算にすら回らない。
-
-  状態を更新する方式は、質問が来る前から、何を残すかを決めなければならない。最新の場所だけなら小さな状態で足りるが、棚を移した順序を全部あとから聞かれると難しい。
-
-  #detail([系譜の読み方])[以降の「系譜」は、公表された世代の順と設計上のつながりを示す。「＋」は複数の技術の合流、「／」は並行する機種。重みを引き継いだと確認できた場合は本文で明示する。]
+  #small[両者の広域層は概ね4層に1層である。比率が等しくても、保存対象と精密な照合の範囲が異なるため、同じ処理量にはならない。]
 ]

@@ -9,7 +9,7 @@
 #include "systems.typ"
 #include "recurrent.typ"
 #include "memory.typ"
+#include "edge.typ"
 #include "diffusion.typ"
 #include "closing.typ"
-#include "guide.typ"
 #include "references.typ"
